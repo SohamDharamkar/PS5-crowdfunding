@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Help Me Get a PS5</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    function addDonor(event) {
+      event.preventDefault();
+      const name = document.getElementById('donorName').value;
+      const amount = document.getElementById('donationAmount').value;
+
+      if (name && amount) {
+        const list = document.getElementById('donorList');
+        const li = document.createElement('li');
+        li.innerHTML = `<strong>${name}</strong> — ₹${amount}`;
+        list.appendChild(li);
+
+        document.getElementById('donorName').value = '';
+        document.getElementById('donationAmount').value = '';
+      }
+    }
+  </script>
+</head>
+
+<body class="text-white bg-black" style="background-image: url('WhatsApp Image 2025-08-02 at 10.04.12 AM.jpeg'); background-size: cover; background-position: center;">
+  <div class="bg-black/60 min-h-screen">
+    <div class="max-w-2xl mx-auto p-4 sm:p-6">
+
+      <!-- Repeated Face Image Top -->
+      <div class="flex justify-center">
+        <img src="WhatsApp Image 2025-08-02 at 10.04.12 AM.jpeg" alt="Soham Photo" class="w-full max-w-md object-cover rounded-xl border-4 border-white shadow-lg" />
+      </div>
+
+      <!-- Title & Intro -->
+      <div class="text-center mt-4">
+        <h1 class="text-4xl font-extrabold mb-2">Help Me Get a PS5 🎮</h1>
+        <p class="text-lg">I'm Soham Dharamkar. Support my dream and become a future shareholder of my company!</p>
+      </div>
+
+      <!-- QR Code -->
+      <div class="mt-6 text-center">
+        <p class="mb-2 font-semibold">Scan the QR code to donate (Max ₹1000)</p>
+        <img src="WhatsApp Image 2025-08-02 at 9.16.38 AM (1).jpeg" alt="QR Code" class="mx-auto w-40 h-40 rounded-xl shadow-lg" />
+      </div>
+
+      <!-- Repeated Face Image Mid -->
+      <div class="flex justify-center mt-6">
+        <img src="WhatsApp Image 2025-08-02 at 10.04.12 AM.jpeg" alt="Soham again" class="w-full max-w-md object-cover rounded-xl border-4 border-white shadow-md" />
+      </div>
+
+      <!-- Promise -->
+      <div class="mt-6 text-center bg-white/20 rounded-xl p-4 shadow-lg">
+        <p class="text-lg font-medium">✨ Everyone who donates will get:</p>
+        <ul class="list-disc list-inside mt-2 text-left">
+          <li>Your name printed on my PS5</li>
+          <li>A shoutout on this page</li>
+          <li>Shares in my future company 🏢</li>
+        </ul>
+      </div>
+
+      <!-- Donation Form -->
+      <div class="mt-8 bg-white/20 p-4 rounded-xl shadow-lg">
+        <h2 class="text-xl font-semibold mb-2">Donate & Get a Shoutout</h2>
+        <form onsubmit="addDonor(event)" class="space-y-3">
+          <input type="text" id="donorName" placeholder="Your Name" required class="w-full p-2 rounded bg-white text-black" />
+          <input type="number" id="donationAmount" placeholder="Amount (₹)" required max="1000" class="w-full p-2 rounded bg-white text-black" />
+          <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded">Submit</button>
+        </form>
+      </div>
+
+      <!-- Donor List -->
+      <div class="mt-6">
+        <h3 class="text-lg font-semibold mb-2">Shoutouts to Donors 💖</h3>
+        <ul id="donorList" class="bg-white/20 p-4 rounded-xl shadow text-sm space-y-1">
+          <!-- Donors will appear here -->
+        </ul>
+      </div>
+
+      <!-- Repeated Face Image Bottom -->
+      <div class="flex justify-center mt-8">
+        <img src="WhatsApp Image 2025-08-02 at 10.04.12 AM.jpeg" alt="Soham bottom" class="w-full max-w-md object-cover rounded-xl border-4 border-white shadow-xl" />
+      </div>
+
+      <!-- Footer -->
+      <div class="mt-10 text-center text-sm text-white">
+        Thank you for your support. Every bit brings me closer to gaming dreams ✨
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
